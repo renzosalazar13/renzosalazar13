@@ -21,14 +21,17 @@ My experience includes predictive modeling, classification, forecasting, compute
 
 ## Featured Project
 
-### [MLOps Bank Attrition](https://github.com/renzosalazar13)
+### [MLOps Bank Attrition — UTEC](https://github.com/utec-curso-mlops-2026-2/mlops-bank-attrition-equipo-1)
 
-End-to-end Machine Learning project focused on predicting customer churn in banking.
+Collaborative end-to-end MLOps project focused on predicting customer attrition in banking.
 
-- Reproducible training, evaluation, and batch inference pipelines.
-- Time-based validation to prevent data leakage.
-- Automated code quality checks and testing with Ruff and pytest.
-- Experiment tracking and model versioning using MLflow Model Registry.
+- Reproducible ML training and evaluation pipelines.
+- Experiment tracking and model versioning with MLflow.
+- CI/CD automation using GitHub Actions and Docker.
+- Batch and online inference with AWS SageMaker.
+- Automated testing, data validation, and drift monitoring.
+
+**Tech Stack:** Python · AWS · SageMaker · MLflow · Docker · GitHub Actions
 
 ## Areas of Interest
 
